@@ -1,0 +1,8 @@
+config MYAPPS_NUTX_SENSOR
+	bool "nutx_sensor sensor monitor"
+	default n
+	select LIBM
+	help
+	  Enable nutx_sensor NSH application.
+	  Reads MPU6050, magnetometer (QMC5883L/HMC5883L/QMC5883P),
+	  and BMP180 over I2C and prints values periodically.
